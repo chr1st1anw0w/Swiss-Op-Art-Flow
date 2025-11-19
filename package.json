@@ -1,0 +1,29 @@
+{
+  "name": "gemini-swiss-op-art-flow",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "^1.4.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "framer-motion": "^11.3.12",
+    "lucide-react": "^0.553.0",
+    "tailwind-merge": "^3.4.0",
+    "clsx": "^2.1.1",
+    "@radix-ui/react-tooltip": "1.0.7",
+    "@radix-ui/react-slot": "1.0.2",
+    "class-variance-authority": "0.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

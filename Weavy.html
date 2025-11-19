@@ -1,0 +1,669 @@
+<div
+  aria-label=""
+  class="flex flex-col items-center justify-center relative cursor-default min-h-[50px] w-[460px] transition-[0.1s] duration-[ease-in-out] p-4 rounded-2xl border-2 border-solid border-transparent [-webkit-box-align:center] [-webkit-box-pack:center] [background:#212126] [filter:none]"
+>
+  <div
+    class="flex items-center w-full justify-between mb-3 [-webkit-box-align:center] [-webkit-box-pack:justify]"
+  >
+    <div class="flex items-center max-w-xs gap-2 [-webkit-box-align:center]">
+      <img
+        alt=""
+        height="24px"
+        width="24px"
+        src="https://app.weavy.ai/menu-images/oa100x100.png"
+      />
+      <span
+        class="text-[rgba(255,255,255,0.8)] text-base font-normal whitespace-nowrap overflow-hidden text-ellipsis transition-[0.25s] duration-[ease-in-out] cursor-pointer pointer-events-auto ml-0 mr-2 my-0"
+      >
+        GPT Image 1
+      </span>
+    </div>
+    <div class="flex items-center [-webkit-box-align:center]">
+      <div class="flex items-center gap-2.5 [-webkit-box-align:center]">
+        <button
+          type="button"
+          tabindex="0"
+          class="text-[rgba(255,255,255,0.8)] relative box-border select-none align-middle appearance-none no-underline text-center flex-[0_0_auto] text-2xl min-w-7 min-h-7 w-7 h-7 rounded cursor-pointer inline-flex items-center justify-center bg-transparent transition-[0.2s] m-0 p-0 border-[none] hover:bg-[#353539] hover:text-white disabled:cursor-not-allowed disabled:text-[rgba(255,255,255,0.4)] disabled:bg-transparent [-webkit-tap-highlight-color:transparent] [outline:0] [-webkit-box-align:center] [-webkit-box-pack:center]"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            height="24"
+            width="24"
+          >
+            <path
+              fill="currentColor"
+              d="M12 13.125C12.6213 13.125 13.125 12.6213 13.125 12C13.125 11.3787 12.6213 10.875 12 10.875C11.3787 10.875 10.875 11.3787 10.875 12C10.875 12.6213 11.3787 13.125 12 13.125Z"
+              id="Vector"
+            ></path>
+            <path
+              fill="currentColor"
+              d="M18.375 13.125C18.9963 13.125 19.5 12.6213 19.5 12C19.5 11.3787 18.9963 10.875 18.375 10.875C17.7537 10.875 17.25 11.3787 17.25 12C17.25 12.6213 17.7537 13.125 18.375 13.125Z"
+              id="Vector_2"
+            ></path>
+            <path
+              fill="currentColor"
+              d="M5.625 13.125C6.24632 13.125 6.75 12.6213 6.75 12C6.75 11.3787 6.24632 10.875 5.625 10.875C5.00368 10.875 4.5 11.3787 4.5 12C4.5 12.6213 5.00368 13.125 5.625 13.125Z"
+              id="Vector_3"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="w-full relative cursor-pointer">
+    <div class="pointer-events-auto">
+      <div
+        class="overflow-hidden border mb-4 rounded-lg border-solid border-transparent"
+      >
+        <div
+          class="bg-[#212126] bg-[linear-gradient(45deg,#2a2a2f_25%,transparent_25%),linear-gradient(-45deg,#2a2a2f_25%,transparent_25%),linear-gradient(45deg,transparent_75%,#2a2a2f_75%),linear-gradient(-45deg,transparent_75%,#2a2a2f_75%)] bg-[30px_30px] bg-[0_0,0_15px,15px_-15px,-15px_0] relative"
+        >
+          <div class="flex flex-col w-full h-full relative">
+            <div
+              class="flex flex-col items-center justify-center h-full w-full [-webkit-box-align:center] [-webkit-box-pack:center]"
+              data-testid="image-list-container"
+            >
+              <div
+                data-testid="image-list-wrapper"
+                class="max-w-[600px] w-full h-auto relative m-auto"
+              >
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749587051/uploads/le8kh5vh8ij7bfve57oa.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749587132/uploads/h4xyymn3vjjyevq2xe3s.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749587204/uploads/csqwt4ckbxbaz1aajxpr.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749587352/uploads/jzvyw0yixmwjkmtujs7f.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749587552/uploads/hgjrmhu77sidx67m9pab.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749588448/uploads/qba9i1pnmugnsae2vtwv.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749615315/uploads/eva3hauuwgwceqtocnmn.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749615375/uploads/wcdir1vika58xdjgh1iu.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749615447/uploads/ezbr8hjq9cxx3ant9vzy.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1024]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749615836/uploads/v7jar5rwp8hv3zfwky9c.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full hidden items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749615924/uploads/wmehd0naed2ndulmz4fl.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="w-full h-full flex items-center justify-center [-webkit-box-align:center] [-webkit-box-pack:center]"
+                >
+                  <img
+                    class="w-full h-full block relative aspect-[auto_1024/1536]"
+                    draggable="false"
+                    src="https://media.weavy.ai/image/upload/v1749616183/uploads/lt2qacptpzk5sbz5dfcy.png"
+                  />
+                  <div
+                    data-testid="gradient-overlay-container"
+                    class="absolute w-full h-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] bottom-0"
+                  >
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [-webkit-box-pack:center] [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="bottom-gradient-overlay"
+                    ></div>
+                    <div
+                      class="flex justify-center absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [-webkit-box-pack:center] [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+                      data-testid="top-gradient-overlay"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            data-testid="gradient-overlay-container"
+            class="absolute w-full overflow-hidden pointer-events-none opacity-0 transition-opacity duration-[0.1s] ease-[ease-in-out] inset-y-0"
+          >
+            <div class="pointer-events-auto">
+              <div
+                class="flex absolute z-10 items-center gap-1 pointer-events-none left-2 top-2 [-webkit-box-align:center]"
+              >
+                <div
+                  class="flex justify-center items-center [-webkit-box-pack:center] [-webkit-box-align:center] [pointer-events:all]"
+                >
+                  <div
+                    class="flex items-center justify-end [-webkit-box-align:center] [-webkit-box-pack:end]"
+                  >
+                    <div
+                      class="flex items-center gap-2 w-fit [-webkit-box-align:center] [pointer-events:all]"
+                    >
+                      <button
+                        type="button"
+                        tabindex="0"
+                        class="text-[rgba(255,255,255,0.8)] relative box-border select-none align-middle appearance-none no-underline text-center flex-[0_0_auto] text-2xl min-w-8 min-h-8 w-8 h-8 rounded cursor-pointer inline-flex items-center justify-center bg-transparent transition-[0.2s] m-0 p-0 border-[none] hover:bg-[rgba(255,255,255,0.16)] hover:text-white disabled:cursor-not-allowed disabled:text-[rgba(255,255,255,0.4)] disabled:bg-transparent [-webkit-tap-highlight-color:transparent] [outline:0] [-webkit-box-align:center] [-webkit-box-pack:center]"
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          viewBox="0 0 12 12"
+                          height="12"
+                          width="12"
+                        >
+                          <path
+                            stroke-linejoin="round"
+                            stroke-linecap="round"
+                            stroke="currentColor"
+                            d="M9.75 4.5L6 8.25L2.25 4.5"
+                          ></path>
+                        </svg>
+                      </button>
+                      <span
+                        class="text-[rgba(255,255,255,0.8)] text-sm font-normal m-0"
+                      >
+                        12 / 12
+                      </span>
+                      <button
+                        type="button"
+                        tabindex="0"
+                        class="text-[rgba(255,255,255,0.8)] relative box-border select-none align-middle appearance-none no-underline text-center flex-[0_0_auto] text-2xl min-w-8 min-h-8 w-8 h-8 rounded cursor-pointer inline-flex items-center justify-center bg-transparent transition-[0.2s] m-0 p-0 border-[none] hover:bg-[rgba(255,255,255,0.16)] hover:text-white disabled:cursor-not-allowed disabled:text-[rgba(255,255,255,0.4)] disabled:bg-transparent [-webkit-tap-highlight-color:transparent] [outline:0] [-webkit-box-align:center] [-webkit-box-pack:center]"
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          viewBox="0 0 12 12"
+                          height="12"
+                          width="12"
+                        >
+                          <path
+                            stroke-linejoin="round"
+                            stroke-linecap="round"
+                            stroke="currentColor"
+                            d="M9.75 4.5L6 8.25L2.25 4.5"
+                          ></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="absolute z-10 flex items-center gap-1 pointer-events-none right-2 top-2 [-webkit-box-align:center]"
+              >
+                <div
+                  class="flex justify-center [-webkit-box-pack:center] [pointer-events:all]"
+                >
+                  <button
+                    type="button"
+                    tabindex="0"
+                    class="text-[rgba(255,255,255,0.8)] relative box-border select-none align-middle appearance-none no-underline text-center flex-[0_0_auto] text-2xl min-w-8 min-h-8 w-8 h-8 rounded cursor-pointer inline-flex items-center justify-center bg-transparent transition-[0.2s] m-0 p-0 border-[none] hover:bg-[rgba(255,255,255,0.16)] hover:text-white disabled:cursor-not-allowed disabled:text-[rgba(255,255,255,0.4)] disabled:bg-transparent [-webkit-tap-highlight-color:transparent] [outline:0] [-webkit-box-align:center] [-webkit-box-pack:center]"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      height="24"
+                      width="24"
+                    >
+                      <g>
+                        <path
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                          stroke="currentColor"
+                          d="M15 4.5H19.5V9"
+                        ></path>
+                        <path
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                          stroke="currentColor"
+                          d="M13.5 10.5L19.5 4.5"
+                        ></path>
+                        <path
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                          stroke="currentColor"
+                          d="M9 19.5H4.5V15"
+                        ></path>
+                        <path
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="1.5"
+                          stroke="currentColor"
+                          d="M10.5 13.5L4.5 19.5"
+                        ></path>
+                      </g>
+                    </svg>
+                  </button>
+                  <button
+                    aria-label="Download all"
+                    type="button"
+                    tabindex="0"
+                    class="text-[rgba(255,255,255,0.8)] relative box-border select-none align-middle appearance-none no-underline text-center flex-[0_0_auto] text-2xl min-w-8 min-h-8 w-8 h-8 rounded cursor-pointer inline-flex items-center justify-center bg-transparent transition-[0.2s] m-0 p-0 border-[none] hover:bg-[rgba(255,255,255,0.16)] hover:text-white disabled:cursor-not-allowed disabled:text-[rgba(255,255,255,0.4)] disabled:bg-transparent [-webkit-tap-highlight-color:transparent] [outline:0] [-webkit-box-align:center] [-webkit-box-pack:center]"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      height="24"
+                      width="24"
+                    >
+                      <path
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="1.125"
+                        stroke="currentColor"
+                        d="M12.5 13.5V3"
+                      ></path>
+                      <path
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="1.125"
+                        stroke="currentColor"
+                        d="M20.75 19.5H4.25"
+                      ></path>
+                      <path
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="1.125"
+                        stroke="currentColor"
+                        d="M16.25 9.75L12.5 13.5L8.75 9.75"
+                      ></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <div class="absolute z-10 pointer-events-none left-4 bottom-4">
+                <div
+                  class="flex items-center [-webkit-box-align:center] [pointer-events:all]"
+                >
+                  <div class="flex items-center [-webkit-box-align:center]">
+                    <span class="text-white text-xs font-normal m-0">
+                      1024x1536
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[30px] scale-[1.8] bottom-0 [background:linear-gradient(to top,rgba(52,51,55,.827),rgba(107,107,120,0))]"
+              data-testid="bottom-gradient-overlay"
+            ></div>
+            <div
+              class="flex absolute w-full h-20 pointer-events-none blur-[30px] translate-y-[-30px] scale-[1.8] top-0 [background:linear-gradient(rgba(52,51,55,.827),rgba(107,107,120,0))]"
+              data-testid="bottom-gradient-overlay"
+            ></div>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col w-full items-start">
+        <div class="flex flex-col gap-3 w-full items-start">
+          <div
+            class="flex w-full justify-between items-stretch [-webkit-box-pack:justify] [-webkit-box-align:stretch]"
+            data-testid="model-node-footer"
+          >
+            <div
+              class="flex flex-col gap-3 items-start justify-center grow [-webkit-box-pack:center] [-webkit-box-flex:1]"
+              data-testid="model-node-footer-left"
+            ></div>
+            <div
+              class="flex justify-end [-webkit-box-pack:end]"
+              data-testid="model-node-footer-right"
+            >
+              <button
+                data-tour-id="run-model-button-8386302c-edad-46d6-9e0e-722dbbca6bbd"
+                type="button"
+                tabindex="0"
+                class="text-white inline-flex items-center justify-center box-border cursor-pointer select-none align-middle appearance-none no-underline leading-normal h-9 bg-transparent text-sm font-medium border min-w-[120px] w-fit normal-case shadow-none relative text-nowrap text-ellipsis overflow-hidden m-0 px-3 py-2 rounded-lg border-solid border-[rgba(255,255,255,0.4)] hover:no-underline hover:shadow-none hover:bg-[rgba(255,255,255,0.08)] hover:border hover:border-solid hover:border-[rgba(255,255,255,0.64)] active:shadow-none [-webkit-box-align:center] [-webkit-box-pack:center] [-webkit-tap-highlight-color:transparent] [outline:0] [transition:background-color 250ms cubic-bezier(.4, 0, .2, 1),box-shadow 250ms cubic-bezier(.4, 0, .2, 1),border-color 250ms cubic-bezier(.4, 0, .2, 1)]"
+              >
+                <span class="-ml-1 mr-2">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    height="24"
+                    width="24"
+                  >
+                    <path
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                      stroke-width="1.125"
+                      stroke="currentColor"
+                      d="M12 20.25L12 3.75"
+                    ></path>
+                    <path
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                      stroke-width="1.125"
+                      stroke="currentColor"
+                      d="M5.25 10.5L12 3.75L18.75 10.5"
+                    ></path>
+                  </svg>
+                </span>
+                Run Model
+              </button>
+            </div>
+          </div>
+        </div>
+        <hr
+          class="shrink-0 self-stretch h-auto bg-[rgba(255,255,255,0.08)] hidden mx-0 my-3 border-[0_0_thin] border-solid border-[rgba(255,255,255,0.12)]"
+        />
+        <div class="flex flex-col w-full gap-3 items-start"></div>
+      </div>
+    </div>
+  </div>
+  <div
+    class="w-8 h-8 transition-[0.2s] duration-[ease-in-out] absolute pointer-events-auto min-w-[5px] min-h-[5px] cursor-crosshair -translate-y-2/4 z-[500] rounded-[100%] border-8 border-solid border-[#212126] -left-4 top-[calc(90px)] [background:#f1a0fa] [filter:none]"
+    data-id="8386302c-edad-46d6-9e0e-722dbbca6bbd-8386302c-edad-46d6-9e0e-722dbbca6bbd-input-prompt-target"
+    data-handlepos="left"
+    data-nodeid="8386302c-edad-46d6-9e0e-722dbbca6bbd"
+    data-handleid="8386302c-edad-46d6-9e0e-722dbbca6bbd-input-prompt"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 16 16"
+      height="16"
+      width="16"
+    >
+      <circle fill="rgba(33, 33, 38, 1)" r="5" cy="8" cx="8"></circle></svg
+    ><svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 16 16"
+      height="16"
+      width="16"
+    >
+      <circle fill="#F1A0FA" r="3" cy="8" cx="8"></circle>
+    </svg>
+    <div
+      aria-label="Text prompt for image generation"
+      class="relative left-[-70px] w-fit opacity-0 pointer-events-none cursor-default transition-[0.2s] duration-[ease-in-out] -top-5"
+    >
+      <span
+        class="capitalize text-sm whitespace-nowrap font-medium text-[#f1a0fa]"
+      >
+        prompt
+        <sup>*</sup>
+      </span>
+    </div>
+  </div>
+  <div
+    class="w-8 h-8 transition-[0.2s] duration-[ease-in-out] delay-[50ms] absolute pointer-events-auto min-w-[5px] min-h-[5px] cursor-crosshair -translate-y-2/4 z-[500] rounded-[100%] border-8 border-solid border-[#212126] -left-4 top-[calc(145px)] [background:#f1a0fa] [filter:none]"
+    data-id="8386302c-edad-46d6-9e0e-722dbbca6bbd-8386302c-edad-46d6-9e0e-722dbbca6bbd-input-size-target"
+    data-handlepos="left"
+    data-nodeid="8386302c-edad-46d6-9e0e-722dbbca6bbd"
+    data-handleid="8386302c-edad-46d6-9e0e-722dbbca6bbd-input-size"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 16 16"
+      height="16"
+      width="16"
+    >
+      <circle fill="rgba(33, 33, 38, 1)" r="5" cy="8" cx="8"></circle></svg
+    ><svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 16 16"
+      height="16"
+      width="16"
+    >
+      <circle fill="#F1A0FA" r="3" cy="8" cx="8"></circle>
+    </svg>
+    <div
+      aria-label="The size of the generated images"
+      class="relative w-fit opacity-0 pointer-events-none cursor-default transition-[0.2s] duration-[ease-in-out] delay-[50ms] -left-11 -top-5"
+    >
+      <span
+        class="capitalize text-sm whitespace-nowrap font-medium text-[#f1a0fa]"
+      >
+        size
+      </span>
+    </div>
+  </div>
+  <div
+    class="w-8 h-8 transition-[0.2s] duration-[ease-in-out] absolute pointer-events-auto min-w-[5px] min-h-[5px] cursor-crosshair -translate-y-2/4 z-[500] rounded-[100%] border-8 border-solid border-[#212126] -right-4 top-[calc(90px)] [background:#6eddb3] [filter:none]"
+    data-id="8386302c-edad-46d6-9e0e-722dbbca6bbd-8386302c-edad-46d6-9e0e-722dbbca6bbd-output-image-source"
+    data-handlepos="right"
+    data-nodeid="8386302c-edad-46d6-9e0e-722dbbca6bbd"
+    data-handleid="8386302c-edad-46d6-9e0e-722dbbca6bbd-output-image"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 16 16"
+      height="16"
+      width="16"
+    >
+      <circle fill="rgba(33, 33, 38, 1)" r="5" cy="8" cx="8"></circle>
+    </svg>
+    <div
+      class="relative w-fit opacity-0 pointer-events-none cursor-default transition-[0.2s] duration-[ease-in-out] left-[30px] -top-5"
+    >
+      <span
+        class="capitalize text-sm whitespace-nowrap font-medium text-[#6eddb3]"
+      >
+        image
+      </span>
+    </div>
+  </div>
+</div>
